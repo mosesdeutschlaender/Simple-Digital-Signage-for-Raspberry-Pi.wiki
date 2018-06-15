@@ -1,4 +1,4 @@
-# Welcome to the Simple-Digital-Signage-for-Raspberry-Pi wiki!
+# Welcome to the Simple Digital Signage for Raspberry Pi wiki!
 
 
 <br><br>
